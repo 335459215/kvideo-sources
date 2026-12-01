@@ -70,16 +70,6 @@
     "priority": 1
   },
   {
-    "id": "souavzyw-com",
-    "name": "souavZY",
-    "baseUrl": "https://api.souavzyw.net/api.php/provide/vod",
-    "searchPath": "",
-    "detailPath": "",
-    "group": "premium",
-    "enabled": true,
-    "priority": 1
-  },
-  {
     "id": "api-ukuapi88-com",
     "name": "U酷影视",
     "baseUrl": "https://api.ukuapi88.com/api.php/provide/vod",
@@ -896,16 +886,6 @@
     "searchPath": "",
     "detailPath": "",
     "group": "normal",
-    "enabled": true,
-    "priority": 10
-  },
-  {
-    "id": "hsckzy-xyz",
-    "name": "黄色仓库",
-    "baseUrl": "https://hsckzy.xyz/api.php/provide/vod",
-    "searchPath": "",
-    "detailPath": "",
-    "group": "premium",
     "enabled": true,
     "priority": 10
   }
