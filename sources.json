@@ -710,16 +710,6 @@
     "priority": 5
   },
   {
-    "id": "aidan",
-    "name": "爱蛋资源",
-    "baseUrl": "https://lovedan.net/api.php/provide/vod",
-    "searchPath": "",
-    "detailPath": "",
-    "group": "normal",
-    "enabled": true,
-    "priority": 5
-  },
-  {
     "id": "yutu",
     "name": "玉兔",
     "baseUrl": "https://yutuzy10.com/api.php/provide/vod",
