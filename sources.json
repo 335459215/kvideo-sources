@@ -710,6 +710,16 @@
     "priority": 5
   },
   {
+    "id": "aidan",
+    "name": "爱蛋资源",
+    "baseUrl": "https://lovedan.net/api.php/provide/vod",
+    "searchPath": "",
+    "detailPath": "",
+    "group": "normal",
+    "enabled": true,
+    "priority": 5
+  },
+  {
     "id": "yutu",
     "name": "玉兔",
     "baseUrl": "https://yutuzy10.com/api.php/provide/vod",
@@ -766,6 +776,16 @@
     "searchPath": "",
     "detailPath": "",
     "group": "premium",
+    "enabled": true,
+    "priority": 5
+  },
+  {
+    "id": "maotai",
+    "name": "茅台资源",
+    "baseUrl": "https://caiji.maotaizy.cc/api.php/provide/vod",
+    "searchPath": "",
+    "detailPath": "",
+    "group": "normal",
     "enabled": true,
     "priority": 5
   },
@@ -860,16 +880,6 @@
     "priority": 5
   },
   {
-    "id": "hsck",
-    "name": "黄色仓库",
-    "baseUrl": "https://hsckzy.vip/api.php/provide/vod",
-    "searchPath": "",
-    "detailPath": "",
-    "group": "premium",
-    "enabled": true,
-    "priority": 5
-  },
-  {
     "id": "hsckzy-xyz",
     "name": "黄色仓库",
     "baseUrl": "https://hsckzy.xyz/api.php/provide/vod",
@@ -878,15 +888,5 @@
     "group": "premium",
     "enabled": true,
     "priority": 5
-  },
-  {
-    "id": "maotai",
-    "name": "茅台资源",
-    "baseUrl": "https://caiji.maotaizy.cc/api.php/provide/vod",
-    "searchPath": "",
-    "detailPath": "",
-    "group": "normal",
-    "enabled": true,
-    "priority": 10
   }
 ]
