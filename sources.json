@@ -190,16 +190,6 @@
     "priority": 1
   },
   {
-    "id": "xiaojizy-live",
-    "name": "小鸡资源",
-    "baseUrl": "https://api.xiaojizy.live/provide/vod",
-    "searchPath": "",
-    "detailPath": "",
-    "group": "premium",
-    "enabled": true,
-    "priority": 1
-  },
-  {
     "id": "117-232",
     "name": "建安采集",
     "baseUrl": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
@@ -848,16 +838,6 @@
     "group": "premium",
     "enabled": true,
     "priority": 5
-  },
-  {
-    "id": "aidan",
-    "name": "爱蛋资源",
-    "baseUrl": "https://lovedan.net/api.php/provide/vod",
-    "searchPath": "",
-    "detailPath": "",
-    "group": "normal",
-    "enabled": true,
-    "priority": 10
   },
   {
     "id": "ffzy-tv",
