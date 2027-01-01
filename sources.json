@@ -870,6 +870,16 @@
     "priority": 5
   },
   {
+    "id": "www-maoyanzy-com",
+    "name": "猫眼资源",
+    "baseUrl": "https://api.maoyanapi.top/api.php/provide/vod",
+    "searchPath": "",
+    "detailPath": "",
+    "group": "normal",
+    "enabled": true,
+    "priority": 10
+  },
+  {
     "id": "hsck",
     "name": "黄色仓库",
     "baseUrl": "https://hsckzy.vip/api.php/provide/vod",
